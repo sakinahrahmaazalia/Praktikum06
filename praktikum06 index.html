@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Praktikum 6 - Pengolah Nilai Mahasiswa</title>
+</head>
+<body>
+  <h3>Cek hasil output pada Console Browser (F12)</h3>
+
+  <script>
+    // Variabel identitas dan komponen nilai mahasiswa
+    let namaMahasiswa = "Syakina";
+    let nilaiTugas = 80;
+    let nilaiUTS = 70;
+    let nilaiUAS = 90;
+
+    // Menghitung nilai akhir (Tugas 30% + UTS 30% + UAS 40%)
+    let nilaiAkhir = (nilaiTugas * 0.30) + (nilaiUTS * 0.30) + (nilaiUAS * 0.40);
+
+    // Percabangan untuk menentukan status kelulusan
+    let statusKelulusan;
+    if (nilaiAkhir >= 60) {
+      statusKelulusan = "LULUS";
+    } else {
+      statusKelulusan = "TIDAK LULUS";
+    }
+
+    // Menampilkan output wajib melalui console.log()
+    console.log("Nama Mahasiswa   : " + namaMahasiswa);
+    console.log("Nilai Akhir      : " + nilaiAkhir);
+    console.log("Status Kelulusan : " + statusKelulusan);
+  </script>
+</body>
+</html>
